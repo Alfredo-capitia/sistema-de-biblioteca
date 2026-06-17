@@ -1,6 +1,4 @@
-// const API_BASE = "https://biblioteca-backend-production-05a1.up.railway.app";
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
-
+ const API_BASE = "https://biblioteca-backend-production-05a1.up.railway.app";
 export interface User {
   id: number;
   nome: string;
@@ -117,7 +115,7 @@ export async function createLivro(data: {
   autor: string;
   quantidade_disponivel: number;
 }): Promise<Livro> {
-  return apiRequest<Livro>("/livros", {
+  return apiRequest<Livro>("livros", {
     method: "POST",
     body: JSON.stringify(data),
   });
@@ -178,7 +176,7 @@ export async function pagarMulta(id: number): Promise<Multa> {
 
 // Carteira
 export async function getSaldo(): Promise<Carteira> {
-  return apiRequest<Carteira>("/carteira/saldo");
+  return apiRequest<Carteira>("carteira/saldo");
 }
 
 export async function depositar(usuario_id: number, valor: number): Promise<{ message: string }> {
