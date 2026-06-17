@@ -80,7 +80,7 @@ export default function LoginPage() {
             <div className="p-3 bg-primary rounded-xl">
               <BookOpen className="h-8 w-8 text-primary-foreground" />
             </div>
-            <h1 className="text-3xl font-bold text-foreground">Biblioteca</h1>
+            <h1 className="text-3xl font-bold text-foreground">Biblioteca usando docker pra rodar localmente</h1>
           </div>
           <p className="text-muted-foreground text-sm">Sistema de Gestão de Biblioteca</p>
         </div>
