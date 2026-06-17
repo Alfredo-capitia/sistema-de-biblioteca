@@ -7,11 +7,13 @@ WORKDIR  /app
 ## copy only de necessary dependencies
 COPY package*.json  pnpm-lock.yaml* ./
 
+## run the npm to install all dependecies
 RUN npm install
-
+## here you copy all fike in your code
 COPY . .
-
+## here you show the port that will be expose in brawser
 EXPOSE 3000
+## the comand to run the project
 CMD [ "npm" , "start"]
 
 
