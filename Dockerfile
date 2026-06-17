@@ -11,6 +11,9 @@ COPY package*.json  pnpm-lock.yaml* ./
 RUN npm install
 ## here you copy all fike in your code
 COPY . .
+
+## uma nota importante gera sempre o build depois de instalar as dependencias 
+RUN npm run build 
 ## here you show the port that will be expose in brawser
 EXPOSE 3000
 ## the comand to run the project
