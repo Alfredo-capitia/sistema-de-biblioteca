@@ -1,4 +1,5 @@
-const API_BASE = "https://biblioteca-backend-production-05a1.up.railway.app";
+// const API_BASE = "https://biblioteca-backend-production-05a1.up.railway.app";
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
 
 export interface User {
   id: number;
